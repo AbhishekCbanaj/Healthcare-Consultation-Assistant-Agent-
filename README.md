@@ -123,6 +123,6 @@ To contribute:
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ## Contact
-For questions or support, contact us at [HealthLetter Support](mailto:bengj1015@gmail.com) or open an issue on GitHub.
+For questions or support, contact us at [HealthLetter Support](mailto:Abhishekbanaj01@gmail.com) or open an issue on GitHub.
 
 ---
